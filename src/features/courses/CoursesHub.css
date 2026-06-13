@@ -1,0 +1,640 @@
+.courses-hub {
+  background: var(--electric-sky);
+  color: var(--color-brand);
+  min-height: 100svh;
+  overflow-x: clip;
+}
+
+.courses-hub h1,
+.courses-hub h2,
+.courses-hub h3 {
+  color: inherit;
+}
+
+.courses-hero {
+  min-height: 82svh;
+  display: flex;
+  align-items: end;
+  padding: 8rem 1.25rem 3rem;
+  background:
+    linear-gradient(135deg, var(--electric-navy), var(--color-brand) 55%, var(--electric-blue));
+  color: var(--electric-ice);
+  border-bottom: 1px solid rgb(var(--electric-cyan-rgb) / 0.32);
+}
+
+.courses-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.55fr);
+  gap: 2rem;
+  align-items: end;
+}
+
+.courses-hero__grid > *,
+.hub-section-heading > *,
+.ecosystem-grid > *,
+.arena-grid > * {
+  min-width: 0;
+}
+
+.courses-hero p.lg {
+  max-width: 48rem;
+  margin-top: 1.5rem;
+}
+
+.courses-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.profile-panel,
+.course-search,
+.mentor-panel,
+.challenge-detail,
+.leaderboard-panel {
+  background: var(--surface-card);
+  color: var(--color-brand);
+  border: 1px solid rgb(var(--electric-blue-rgb) / 0.22);
+  border-radius: 0.5rem;
+}
+
+.profile-panel {
+  padding: 1.5rem;
+}
+
+.profile-panel__tags,
+.course-card__tags,
+.badge-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.profile-panel__tags span,
+.course-card__tags span,
+.preview-drawer span,
+.project-card small {
+  background: var(--color-border);
+  color: var(--color-brand);
+  padding: 0.35rem 0.55rem;
+  border-radius: 0.375rem;
+  font-family: "Geist Mono";
+  font-size: 0.72rem;
+}
+
+.course-search {
+  margin-top: -1px;
+  padding: 1.5rem;
+  border-radius: 0;
+}
+
+.course-search label {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.course-search label span {
+  font-family: "Geist Mono";
+  font-size: 0.8rem;
+}
+
+.course-search input {
+  width: 100%;
+  border: 1px solid rgb(var(--color-brand-rgb) / 0.2);
+  background: var(--surface-card);
+  color: var(--color-brand);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.filter-row button,
+.ai-card button,
+.track-tabs button {
+  border: 1px solid rgb(var(--electric-blue-rgb) / 0.24);
+  background: var(--surface-card);
+  color: var(--color-brand);
+  cursor: pointer;
+  font-family: "Geist Mono";
+  font-size: 0.78rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.5rem;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.filter-row button:hover,
+.filter-row button.is-active,
+.track-tabs button:hover,
+.track-tabs button.is-active {
+  background: var(--electric-blue);
+  color: var(--electric-ice);
+}
+
+.discovery-stack {
+  display: grid;
+  gap: clamp(3rem, 6vw, 5rem);
+  padding-top: clamp(3.5rem, 7vw, 5rem);
+  padding-bottom: clamp(3.5rem, 7vw, 5rem);
+}
+
+.hub-section-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(280px, 0.55fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: end;
+  margin-bottom: 1.5rem;
+}
+
+.hub-section-heading h2 {
+  overflow-wrap: anywhere;
+}
+
+.hub-section-heading > p {
+  max-width: 34rem;
+}
+
+.hub-rail,
+.search-results {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.hub-slider {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.hub-slider__controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.hub-slider__controls button {
+  border: 1px solid rgb(var(--color-brand-rgb) / 0.14);
+  background: var(--surface-card);
+  color: var(--color-brand);
+  cursor: pointer;
+  font-family: "Geist Mono";
+  font-size: 0.72rem;
+  min-height: 2.5rem;
+  min-width: 4.5rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: 0.5rem;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.hub-slider__controls button:hover,
+.hub-slider__controls button:focus-visible {
+  background: var(--color-accent);
+  color: var(--color-brand);
+}
+
+.hub-band--dark .hub-slider__controls button,
+.hub-band--arena .hub-slider__controls button,
+.hub-band--ai .hub-slider__controls button {
+  background: var(--surface-card);
+  color: var(--color-brand);
+}
+
+.hub-rail__scroll {
+  display: grid;
+  grid-auto-columns: minmax(320px, 420px);
+  grid-auto-flow: column;
+  gap: 1rem;
+  width: 100%;
+  inline-size: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding: 0.25rem 0 1rem;
+  scroll-snap-type: x proximity;
+  scroll-behavior: smooth;
+  scrollbar-color: var(--color-accent) transparent;
+  touch-action: pan-x;
+  -webkit-overflow-scrolling: touch;
+}
+
+.hub-rail__scroll:focus-visible {
+  outline-color: var(--color-accent);
+}
+
+.course-card {
+  min-height: 540px;
+  display: grid;
+  grid-template-rows: 204px 1fr;
+  background: var(--surface-card);
+  color: var(--color-brand);
+  border: 1px solid rgb(var(--electric-blue-rgb) / 0.22);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  scroll-snap-align: start;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.course-card:hover,
+.course-card:focus-within {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-soft);
+}
+
+.course-card__media {
+  position: relative;
+  background:
+    linear-gradient(180deg, rgb(var(--color-brand-rgb) / 0), rgb(var(--color-brand-rgb) / 0.72)),
+    var(--course-image) center/cover;
+}
+
+.course-card__save,
+.course-card__preview {
+  position: absolute;
+  border: 1px solid rgb(var(--color-bg-rgb) / 0.4);
+  background: rgb(var(--color-brand-rgb) / 0.78);
+  color: var(--text-inverse);
+  cursor: pointer;
+  font-family: "Geist Mono";
+  font-size: 0.72rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.375rem;
+}
+
+.course-card__save {
+  top: 1rem;
+  right: 1rem;
+}
+
+.course-card__save.is-saved {
+  background: var(--color-accent);
+  color: var(--color-brand);
+}
+
+.course-card__preview {
+  bottom: 1rem;
+  left: 1rem;
+}
+
+.course-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1.25rem;
+}
+
+.course-card__body h3 {
+  font-size: clamp(1.7rem, 2.5vw, 2.15rem);
+  line-height: 0.95;
+  overflow-wrap: anywhere;
+}
+
+.course-card__body p {
+  line-height: 1.45;
+}
+
+.course-card__meta,
+.course-card__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  font-family: "Geist Mono";
+  font-size: 0.72rem;
+  border-radius: 0.375rem;
+}
+
+.course-card__progress {
+  height: 0.5rem;
+  margin-top: auto;
+  background: var(--color-border);
+  overflow: hidden;
+}
+
+.course-card__progress span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--electric-blue), var(--electric-cyan));
+}
+
+.hub-band {
+  padding: clamp(3.5rem, 7vw, 5rem) max(1.25rem, calc((100vw - 2000px) / 2 + 2rem));
+  background: var(--electric-mist);
+  color: var(--color-brand);
+}
+
+.hub-band--dark {
+  background: var(--electric-sky);
+  color: var(--color-brand);
+}
+
+.hub-band--arena {
+  background: var(--electric-mist);
+  color: var(--color-brand);
+}
+
+.hub-band--ai {
+  background: var(--electric-navy);
+  color: var(--text-inverse);
+}
+
+.track-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.35rem;
+  scrollbar-color: var(--color-accent) transparent;
+}
+
+.ecosystem-grid,
+.arena-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.55fr);
+  gap: 1.5rem;
+}
+
+.roadmap-map {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-flow: row;
+  grid-auto-columns: auto;
+  gap: 1rem;
+}
+
+.roadmap-node,
+.challenge-stack button {
+  min-height: 150px;
+  border: 1px solid rgb(var(--electric-blue-rgb) / 0.22);
+  background: var(--surface-card);
+  color: var(--color-brand);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  text-align: left;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.roadmap-node:hover,
+.roadmap-node.is-selected,
+.challenge-stack button:hover,
+.challenge-stack button.is-active {
+  background: var(--electric-blue);
+  color: var(--electric-ice);
+}
+
+.roadmap-node--locked {
+  opacity: 0.6;
+}
+
+.mentor-panel,
+.challenge-detail,
+.leaderboard-panel {
+  padding: 1.25rem;
+}
+
+.mentor-card,
+.leader-row {
+  border-bottom: 1px solid rgb(var(--color-brand-rgb) / 0.16);
+  padding: 1rem 0;
+}
+
+.project-list {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.project-list p {
+  background: var(--surface-soft);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+
+.challenge-stack {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-flow: row;
+  grid-auto-columns: auto;
+  gap: 1rem;
+}
+
+.timer-box {
+  background: var(--electric-navy);
+  color: var(--text-inverse);
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+.timer-box strong {
+  display: block;
+  font-size: 3rem;
+}
+
+.room-grid,
+.project-market,
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-flow: row;
+  grid-auto-columns: auto;
+  gap: 1rem;
+}
+
+.room-card,
+.ai-card {
+  background: var(--surface-card);
+  border: 1px solid rgb(var(--electric-blue-rgb) / 0.22);
+  border-radius: 0.5rem;
+  color: var(--color-brand);
+  min-height: 230px;
+  padding: 1.25rem;
+  scroll-snap-align: start;
+}
+
+.project-card {
+  background: var(--surface-card);
+  color: var(--color-brand);
+  border: 1px solid rgb(var(--electric-blue-rgb) / 0.22);
+  border-radius: 0.5rem;
+  min-height: 260px;
+  padding: 1.25rem;
+  scroll-snap-align: start;
+}
+
+.project-card div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.ai-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ai-card button {
+  margin-top: auto;
+  background: var(--color-accent);
+}
+
+.preview-drawer {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 20;
+  width: min(560px, calc(100vw - 2rem));
+  background: var(--surface-page);
+  color: var(--color-brand);
+  border: 1px solid rgb(var(--color-brand-rgb) / 0.14);
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgb(var(--color-brand-rgb) / 0.12);
+  padding: 1.25rem;
+}
+
+.preview-drawer > button {
+  float: right;
+  border: 1px solid rgb(var(--color-brand-rgb) / 0.2);
+  background: var(--color-brand);
+  color: var(--text-inverse);
+  cursor: pointer;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.preview-drawer div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+@media (max-width: 1100px) {
+  .courses-hero__grid,
+  .hub-section-heading,
+  .ecosystem-grid,
+  .arena-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .roadmap-map,
+  .room-grid,
+  .project-market,
+  .ai-grid {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(280px, 42vw);
+  }
+}
+
+@media (max-width: 700px) {
+  .courses-hero {
+    min-height: auto;
+    padding-top: 7rem;
+  }
+
+  .courses-hero h1 {
+    font-size: clamp(3rem, 15vw, 3.6rem);
+  }
+
+  .hub-section-heading {
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .hub-section-heading > p {
+    font-size: 0.98rem;
+  }
+
+  .hub-slider__controls {
+    justify-content: space-between;
+    margin-bottom: 0.6rem;
+  }
+
+  .hub-slider__controls button {
+    min-width: 0;
+    width: calc(50% - 0.25rem);
+  }
+
+  .hub-rail__scroll {
+    grid-auto-columns: calc(100vw - 2.5rem);
+    gap: 0.85rem;
+    margin-inline: -1.25rem;
+    padding-inline: 1.25rem;
+    scroll-padding-inline: 1.25rem;
+    scroll-snap-type: x mandatory;
+  }
+
+  .course-card {
+    min-height: 0;
+    grid-template-rows: 180px 1fr;
+  }
+
+  .course-card__body {
+    padding: 1rem;
+  }
+
+  .course-card__body h3 {
+    font-size: clamp(1.45rem, 8vw, 1.72rem);
+  }
+
+  .course-card__body p {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+
+  .course-card__stats {
+    gap: 0.5rem;
+    font-size: 0.66rem;
+  }
+
+  .filter-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.4rem;
+    scrollbar-color: var(--color-accent) transparent;
+  }
+
+  .filter-row button,
+  .track-tabs button {
+    flex: 0 0 auto;
+  }
+
+  .track-tabs {
+    flex-wrap: nowrap;
+    margin-inline: -1.25rem;
+    padding-inline: 1.25rem;
+  }
+
+  .roadmap-map,
+  .challenge-stack,
+  .room-grid,
+  .project-market,
+  .ai-grid {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: calc(100vw - 2.5rem);
+  }
+
+  .hub-band {
+    padding: 3.5rem 1.25rem;
+  }
+}

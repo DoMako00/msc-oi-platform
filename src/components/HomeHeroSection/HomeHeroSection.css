@@ -1,0 +1,328 @@
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 82svh;
+  background:
+    radial-gradient(circle at 12% 18%, rgb(var(--electric-cyan-rgb) / 0.3), transparent 24rem),
+    radial-gradient(circle at 82% 16%, rgb(var(--color-accent-rgb) / 0.22), transparent 20rem),
+    linear-gradient(135deg, var(--electric-navy) 0%, var(--color-brand) 45%, var(--electric-blue) 100%);
+  color: var(--electric-ice);
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgb(var(--electric-ice-rgb) / 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--electric-ice-rgb) / 0.08) 1px, transparent 1px);
+  background-size: 72px 72px;
+  pointer-events: none;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 82svh;
+  padding-top: 5.5rem;
+  padding-bottom: 4rem;
+  overflow: hidden;
+}
+
+.hero .container .hero-content-main {
+  width: min(100%, 76rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.hero .container .hero-content-main .hero-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  max-width: 64rem;
+}
+
+.hero .hero-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero .hero-meta-row p.sm {
+  width: max-content;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+  border-radius: 0.55rem;
+  background: rgb(var(--electric-ice-rgb) / 0.1);
+  color: rgb(var(--electric-ice-rgb) / 0.82);
+}
+
+.hero h1 {
+  max-width: 13ch;
+  font-size: clamp(4.2rem, 8vw, 8.3rem);
+  color: var(--electric-ice);
+  text-wrap: balance;
+}
+
+.hero p.lg {
+  max-width: 46rem;
+  color: rgb(var(--electric-ice-rgb) / 0.84);
+}
+
+.hero .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.25rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.hero .hero-primary-link,
+.hero .hero-secondary-link {
+  text-transform: uppercase;
+  text-decoration: none;
+  font-family: "PP Pangram Sans";
+  font-size: 0.95rem;
+  font-weight: 900;
+}
+
+.hero .hero-primary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: max-content;
+  max-width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 0.55rem;
+  background: var(--color-accent);
+  color: var(--electric-navy);
+  box-shadow: 0 16px 36px rgb(var(--color-accent-rgb) / 0.18);
+}
+
+.hero .hero-primary-link::after {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.hero .hero-secondary-link {
+  color: var(--color-accent);
+  border-bottom: 2px solid rgb(var(--color-accent-rgb) / 0.55);
+  padding-bottom: 0.25rem;
+}
+
+.hero h1,
+.hero p {
+  color: inherit;
+}
+
+.hero .hero-signal-panel {
+  width: 100%;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.hero .hero-signal {
+  min-width: 0;
+  min-height: 7.8rem;
+  padding: 1.15rem;
+  border: 1px solid rgb(var(--electric-cyan-rgb) / 0.36);
+  border-radius: 0.75rem;
+  background:
+    linear-gradient(135deg, rgb(var(--electric-ice-rgb) / 0.13), rgb(var(--electric-cyan-rgb) / 0.12));
+  box-shadow: 0 20px 70px rgb(var(--shadow-strong-rgb) / 0.22);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hero .hero-signal:nth-child(2) {
+  transform: translateX(-1.75rem);
+  border-color: rgb(var(--color-accent-rgb) / 0.45);
+}
+
+.hero .hero-signal strong {
+  font-family: "Big Shoulders Display";
+  font-size: 4rem;
+  line-height: 0.85;
+  color: var(--color-accent);
+}
+
+.hero .hero-signal span {
+  text-transform: uppercase;
+  font-family: "Geist Mono";
+  font-size: 0.78rem;
+  letter-spacing: 0.1rem;
+  color: rgb(var(--electric-ice-rgb) / 0.72);
+}
+
+.featured-work {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 8rem 0 6rem 0;
+  background-color: var(--base-100);
+  overflow: hidden;
+}
+
+.featured-work .featured-work-header-content {
+  margin: 0 auto;
+  width: 65%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5rem;
+  text-align: center;
+}
+
+.featured-work .featured-work-header {
+  width: 50%;
+}
+
+.featured-work .featured-work-header-content .arrow {
+  width: 3rem;
+}
+
+.featured-work .featured-work-header-content .featured-work-header-copy {
+  width: 50%;
+}
+
+.client-reviews-header-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: var(--base-100);
+  overflow: hidden;
+}
+
+.client-reviews-header-container .client-reviews-header-content {
+  margin: 0 auto;
+  width: 65%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5rem;
+  text-align: center;
+}
+
+.client-reviews-header-container .client-reviews-header {
+  width: 50%;
+}
+
+.client-reviews-header-container .client-reviews-header-content .arrow {
+  width: 3rem;
+}
+
+.client-reviews-header-container
+  .client-reviews-header-content
+  .client-reviews-header-copy {
+  width: 50%;
+}
+
+@media (max-width: 1000px) {
+  .hero {
+    min-height: auto;
+  }
+
+  .hero .container {
+    min-height: 68svh;
+    padding: 5rem 1.25rem 2rem;
+  }
+
+  .hero .container .hero-content-main {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .hero .hero-meta-row {
+    justify-content: center;
+  }
+
+  .hero .hero-meta-row p.sm {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .hero .container .hero-content-main .hero-header {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero h1 {
+    width: 100%;
+    max-width: 21rem;
+    font-size: clamp(2.95rem, 13.4vw, 3.9rem);
+    overflow-wrap: normal;
+  }
+
+  .hero p.lg {
+    font-size: 1.05rem;
+    max-width: 32rem;
+  }
+
+  .hero .hero-actions {
+    justify-content: center;
+  }
+
+  .hero .hero-primary-link,
+  .hero .hero-secondary-link {
+    font-size: 0.78rem;
+  }
+
+  .hero .hero-signal-panel {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.6rem;
+  }
+
+  .hero .hero-signal {
+    min-height: 5.5rem;
+    padding: 0.75rem 0.55rem;
+  }
+
+  .hero .hero-signal:nth-child(2) {
+    transform: none;
+  }
+
+  .hero .hero-signal strong {
+    font-size: clamp(2rem, 10vw, 2.5rem);
+  }
+
+  .hero .hero-signal span {
+    font-size: 0.62rem;
+    letter-spacing: 0.04rem;
+  }
+
+  .featured-work .featured-work-header,
+  .featured-work .featured-work-header-content,
+  .featured-work .featured-work-header-content .featured-work-header-copy,
+  .client-reviews-header-container .client-reviews-header,
+  .client-reviews-header-container .client-reviews-header-content,
+  .client-reviews-header-container
+    .client-reviews-header-content
+    .client-reviews-header-copy {
+    width: 100%;
+  }
+
+  .featured-work-list {
+    padding: 8rem 0 !important;
+  }
+
+  .featured-work-list .row {
+    width: 100% !important;
+    flex-direction: column;
+  }
+}

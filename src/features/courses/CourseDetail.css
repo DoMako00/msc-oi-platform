@@ -1,0 +1,113 @@
+.course-detail-shell {
+  background:
+    radial-gradient(circle at 18% 10%, rgb(var(--electric-cyan-rgb) / 0.22), transparent 24rem),
+    linear-gradient(180deg, var(--electric-sky), var(--electric-mist));
+}
+
+.course-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.course-detail-meta,
+.course-detail-chip-grid,
+.course-detail-actions,
+.course-detail-outcomes div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.course-detail-meta {
+  margin-top: 1.5rem;
+}
+
+.course-detail-meta span,
+.course-detail-chip-grid span,
+.course-detail-outcomes span {
+  border-radius: 999px;
+  font-family: "Geist Mono";
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.course-detail-meta span {
+  padding: 0.55rem 0.7rem;
+  background: rgb(var(--electric-blue-rgb) / 0.1);
+  color: var(--color-brand);
+}
+
+.course-detail-actions {
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.course-detail-chip-grid {
+  margin-top: 2rem;
+}
+
+.course-detail-chip-grid span {
+  padding: 0.45rem 0.65rem;
+  border: 1px solid rgb(var(--electric-blue-rgb) / 0.24);
+  color: var(--electric-blue);
+}
+
+.course-detail-outcomes {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  border: 1px solid rgb(var(--electric-blue-rgb) / 0.16);
+  border-radius: 0.75rem;
+  background: var(--electric-mist);
+  box-shadow: var(--shadow-soft);
+}
+
+.course-detail-outcomes div {
+  margin-top: 1rem;
+}
+
+.course-detail-outcomes span {
+  padding: 0.6rem 0.75rem;
+  background: var(--color-accent);
+  color: var(--color-brand);
+  font-weight: 700;
+}
+
+.course-chapters {
+  display: grid;
+  gap: 1rem;
+}
+
+.course-chapter-card h3 {
+  font-size: clamp(2.4rem, 5vw, 4.6rem);
+}
+
+.course-lesson-row {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+}
+
+.course-lesson-row:hover {
+  transform: translateX(0.35rem);
+  border-color: var(--electric-blue);
+  background: rgb(var(--electric-blue-rgb) / 0.08);
+}
+
+@media (max-width: 1000px) {
+  .course-detail-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .course-lesson-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
